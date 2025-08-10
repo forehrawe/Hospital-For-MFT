@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Doctors</title>
+</head>
+<body>
+    <h2>All Doctors</h2>
+    <ul>
+        {% for doctor in result %}
+        <li>
+            ID: {{ doctor.id }} |
+            Name: {{ doctor.name }} |
+            Family: {{ doctor.family }} |
+            National Code: {{ doctor.nationalCode }} |
+            Expertise: {{ doctor.expertise }} |
+            Ward ID: {{ doctor.ward }}
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

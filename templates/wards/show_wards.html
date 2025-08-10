@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Wards</title>
+</head>
+<body>
+    <h2>Wards List</h2>
+    <ul>
+        {% for w in result %}
+        <li>{{ w.id }} - {{ w.ward_name }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

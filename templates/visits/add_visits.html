@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Visit</title>
+</head>
+<style>
+    input {
+        border-radius: 5px;
+        width: 300px;
+        height: 30px;
+        display: block;
+        margin: 10px 0;
+    }
+</style>
+<body>
+    <form method="POST">
+        <input name="patient_id" type="text" placeholder="Patient ID">
+        <input type="text" name="doctor_id" placeholder="Doctor ID">
+        <input style="border: 1px; background-color: gray" type="submit" value="Add Visit">
+    </form>
+
+    {% if message %}
+        <p>{{ message }}</p>
+    {% endif %}
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Delete Visit</title>
+    <style>
+        input, button {
+            margin: 10px 0;
+            padding: 8px;
+            border-radius: 5px;
+            width: 300px;
+            display: block;
+        }
+        button {
+            background-color: #555;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Delete Visit</h1>
+    
+
+    <form method="POST">
+        <input type="number" name="id" placeholder="Visit ID" required />
+        <button type="submit">Delete Visit</button>
+    </form>
+
+    {% if message %}
+        <p>{{ message }}</p>
+    {% endif %}
+</body>
+</html>
